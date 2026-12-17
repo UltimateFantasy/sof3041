@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="SinhVienServiceTest" type="JUnit" factoryName="JUnit">
+    <module name="sof3041-phan234" />
+    <option name="PACKAGE_NAME" value="Bai2" />
+    <option name="MAIN_CLASS_NAME" value="Bai2.SinhVienServiceTest" />
+    <option name="TEST_OBJECT" value="class" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
